@@ -12,7 +12,7 @@ BSCoreを使用することによって、以下の機能をコーディング�
 1. SQLite等のSQLファイル ※JDBCであることが必須です
 1. properties拡張子の翻訳ファイル作成
 1. RequestFiles.txtを用いたあらゆるファイルの作成
-1. 権限を共通のpermission.ymlで使用可能 (permission.ymlはBSCoreフォルダ内のものが使われます)
+1. 権限を共通のpermission.ymlで使用可能(permission.ymlはBSCoreフォルダ内のものが使われます)
 
 BSCoreを使用する最大のメリットは、派生プラグインを作成する際に劇的にjarファイルの容量を削減できることです。
 
