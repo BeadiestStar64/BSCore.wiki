@@ -20,4 +20,4 @@ BSシリーズプラグインでは、複雑な機能を持ちながらもわず
 # 動作保証プラグイン
 |プラグイン名|作成者|URL|備考|
 |:---:|:---:|:---:|:---:|
-|BSEnomy|BeadiestStar64|[URL]()|BSシリーズプラグイン|
+|BSEconomy|[BeadiestStar64](https://github.com/BeadiestStar64)|[URL](https://github.com/BeadiestStar64/BSEconomy)|BSシリーズプラグイン|
